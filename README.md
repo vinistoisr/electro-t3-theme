@@ -2,7 +2,17 @@
 
 A T3 Code theme for electrical engineers. The colours come from T3 Soft. Behind the chat, engineering drawings draw themselves line by line, and the UI uses electrical symbols.
 
-![Background drawing](screenshots/dark_0890.png)
+![Electro in T3 Code, dark mode](screenshots/app-dark.png)
+
+### The drawing, sped up
+
+Each sheet takes about 7 minutes to draw in the app. This time-lapse shows the three sheets drawing, holding and fading out:
+
+![Drawing time-lapse](screenshots/electro-drawing-timelapse.gif)
+
+The same time-lapse in the app (light mode). The drawing stays faint behind the message column:
+
+![App time-lapse](screenshots/electro-app-timelapse.gif)
 
 ## What it changes
 
@@ -26,6 +36,10 @@ A T3 Code theme for electrical engineers. The colours come from T3 Soft. Behind 
 - **Titles:** DIN-style lettering (Bahnschrift on Windows; it falls back to the system font elsewhere).
 
 Light and dark modes are both included. With *reduce motion* turned on in your OS, the animations are off.
+
+![Electro in T3 Code, light mode](screenshots/app-light.png)
+
+Close-ups of the UI pieces (knife switches, E-stop, send, phasor spinner, terminal-block icon, callout tooltip, drawing-sheet dialog), rendered from the theme CSS on a test page:
 
 ![UI details, dark](screenshots/ui-extras-dark.png)
 ![UI details, light](screenshots/ui-extras-light.png)
